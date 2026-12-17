@@ -18,3 +18,7 @@
 
 /brand/*
   Cache-Control: public, max-age=2592000
+
+/assets/img/email/*
+  Cache-Control: public, max-age=2592000
+  Access-Control-Allow-Origin: *
